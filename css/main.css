@@ -1,0 +1,965 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0 0;
+    padding: 0 0;
+    font-family: "League Spartan", sans-serif;
+    background-color: #faf2f8;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* hidden element in Desktop view */
+.mobile-view {
+    display: none;
+}
+
+.desktop-view {
+    display: initial;
+}
+
+/* start head text */
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 5px;
+    font-weight: 300;
+    color: black;
+    text-transform: capitalize;
+}
+
+.breadcrumbs span {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.head-text {
+    background-color: #eee;
+    margin: 0 0;
+    padding: 2rem 2rem 2rem 3rem;
+}
+
+.head-text p {
+    margin: 0;
+}
+
+.head-text p a {
+    margin: 0;
+    text-decoration: none;
+    color: black;
+    font-weight: 400;
+}
+
+.head-text h2.main-text {
+    margin: 1.2rem 0 0;
+    padding: 1rem 0 0;
+    font-size: 2.5rem;
+}
+
+/* start main page */
+.main-page {
+    display: grid;
+    grid-template-columns: 1fr 450px;
+    gap: 1rem;
+}
+
+/* start weeks */
+.main-page .weeks {
+    padding: 1rem;
+}
+
+.main-page .weeks>h2 {
+    text-transform: capitalize;
+    font-size: 1.7rem;
+}
+
+.main-page .weeks .progress {
+    width: 100%;
+    height: 5px;
+    margin: 4rem auto;
+    background-color: #e6e6e6;
+    border-radius: 6px;
+    position: relative;
+}
+
+.main-page .weeks .progress::after {
+    position: absolute;
+    content: '63%';
+    color: #485293;
+    top: 15px;
+    left: calc(63% - 15px);
+}
+
+.main-page .weeks .progress span {
+    display: block;
+    width: 63%;
+    height: 100%;
+    background-color: #6ABD8A;
+    border-radius: 6px;
+    position: relative;
+}
+
+.main-page .weeks .progress span::before {
+    position: absolute;
+    content: 'You';
+    top: -50px;
+    right: -14px;
+    border: 3px solid #C8C8C8;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #485293;
+    font-size: 12px;
+    padding: 4px;
+}
+
+.main-page .weeks .progress span::after {
+    position: absolute;
+    content: '';
+    width: 0;
+    height: 0;
+    top: -14px;
+    right: -7px;
+    border: 8px solid transparent;
+    border-top-color: #C8C8C8;
+}
+
+.main-page .weeks .week-one {
+    border: 1px solid #e6e6e6;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+
+.main-page .weeks .week-one>h3 {
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.main-page .weeks .week-one .content>* {
+    padding: 0.3rem 0;
+}
+
+.main-page .weeks .week-one .content>*:not(:last-child) {
+    border-bottom: 2px solid #C8C8C8;
+}
+
+.main-page .weeks .week-one .content>p {
+    color: #808080;
+    text-transform: capitalize;
+    font-size: 1rem;
+    line-height: 1.6;
+    padding-bottom: 1rem;
+}
+
+.main-page .weeks .week-one .content .line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-page .weeks .week-one .content .line p {
+    text-transform: capitalize;
+    font-size: 1rem;
+    color: #6c6c6c;
+    font-weight: 300;
+    text-transform: capitalize;
+    line-height: 1.5;
+}
+
+.main-page .weeks .week-one .content .line p i {
+    margin-right: 6px;
+}
+
+.main-page .weeks .week-one .content .line span {
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.main-page .weeks .week-one .content .line span.question {
+    background-color: #FDF2F4;
+    color: red;
+}
+
+.main-page .weeks .week-one .content .line span.minute {
+    background-color: #F2FAF8;
+    color: green;
+}
+
+/* end weeks */
+/* start video */
+
+.main-page .video-section {
+    background-color: #F2FAF8;
+    padding: 0 0 0 3rem;
+}
+
+.main-page .video-section .video {
+    width: 100%;
+}
+
+.main-page .video-section .video.fixed-top {
+    width: 100%;
+    position: sticky;
+    top: 0;
+}
+
+.main-page .video-section .video video {
+    width: 100%;
+    /* height: 500px; */
+}
+
+.main-page .video-section .icons {
+    margin: 1rem 0 3rem;
+    display: flex;
+}
+
+.main-page .video-section .icons i {
+    margin-right: 1rem;
+    border: 2px solid #808080;
+    border-radius: 50%;
+    padding: 0.5rem;
+    color: #808080;
+    font-size: 1rem;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-page .video-section .material {
+    margin-top: 2rem;
+}
+
+.main-page .video-section .material>h2 {
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: #18181e;
+}
+
+.main-page .video-section .material .material-col {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    background-color: white;
+}
+
+.main-page .video-section .material .col {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-between;
+    flex-basis: 300px;
+}
+
+.main-page .video-section .material .col .line {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 0;
+    margin: 0 1.5rem;
+}
+
+.main-page .video-section .material .col .line:not(:last-child) {
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.main-page .video-section .material .col .line p {
+    margin: 0 0;
+}
+
+.main-page .video-section .material .col .line p i {
+    padding: 0 0;
+    margin-right: 5px;
+    color: #808080;
+}
+
+.main-page .video-section .comments {
+    background-color: white;
+    margin-top: 3rem;
+}
+
+.main-page .video-section .comments>h2 {
+    color: #000;
+    font-size: 1.7rem;
+    font-weight: 600;
+}
+
+.main-page .video-section .comments .comment {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 1rem;
+    margin-left: 1rem;
+}
+
+.main-page .video-section .comments .comment .image {
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 0.7rem;
+    overflow: hidden;
+}
+
+.main-page .video-section .comments .comment .image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.main-page .video-section .comments .comment .text {
+    padding: 0 1rem 1rem;
+}
+
+.main-page .video-section .comments .comment .text h4 {
+    font-weight: 600;
+    font-size: 1rem;
+    color: #6c6c6c;
+}
+
+.main-page .video-section .comments .comment .text p.date {
+    color: #808080;
+}
+
+.main-page .video-section .comments .comment .text p.info {
+    color: #808080;
+    line-height: 1.5;
+}
+
+.main-page .form {
+    padding: 2rem;
+}
+
+.main-page .video-section .form form textarea {
+    display: block;
+    width: 80%;
+    max-width: 85%;
+    min-width: 300px;
+    min-height: 80px;
+    max-height: 240px;
+    /* margin: auto; */
+    height: 200px;
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    padding: 0.5rem;
+}
+
+.main-page .video-section .form form textarea:focus {
+    outline: none;
+}
+
+.main-page .video-section .form form button {
+    background-color: #41B69D;
+    margin: 1.5rem 0;
+    padding: 0.8rem;
+    color: white;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* end video */
+
+/* mobile screen */
+/* size screen because in this size there is scroll but this size only for mobile  */
+@media (max-width:992px) {
+
+    /* start head text */
+    .mobile-view {
+        display: initial;
+    }
+
+    .desktop-view {
+        display: none !important;
+    }
+
+    .head-text {
+        padding: 1rem;
+    }
+
+    .head-text h2 {
+        font-size: 1.5rem;
+        line-height: 1.6;
+        margin-top: 0;
+    }
+
+    .head-text h2 .mobile-view {
+        display: inline-block;
+    }
+
+
+    /* start ask section */
+    .main-page .ask-section {
+        margin: 1rem 0 3rem;
+        display: flex;
+    }
+
+    .main-page .ask-section i {
+        margin-right: 1rem;
+        border: 2px solid #808080;
+        border-radius: 50%;
+        padding: 0.5rem;
+        color: #808080;
+        font-size: 1rem;
+        width: 35px;
+        height: 35px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* End ask section */
+
+    /* start main page */
+    .main-page {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .main-page .video-section .material .material-col {
+        margin-top: 0rem;
+        /* display: flex; */
+        flex-flow: column wrap;
+        /* justify-content: space-between; */
+        gap: 0rem;
+    }
+
+    .main-page .video-section .material .col {
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: space-between;
+        flex-basis: auto;
+    }
+
+    .main-page .video-section .material .col .line {
+        padding: 1.5rem 0rem;
+        margin: 0 1.5rem;
+    }
+
+    .main-page .video-section .material .col .line {
+        border-bottom: 1px solid #e6e6e6;
+    }
+
+    .main-page .mobile-view.prog .progress {
+        width: 100%;
+        height: 5px;
+        margin: 5rem auto;
+        background-color: #e6e6e6;
+        border-radius: 6px;
+        position: relative;
+    }
+
+    .main-page .mobile-view.prog .progress::after {
+        position: absolute;
+        content: '63%';
+        color: #485293;
+        top: 15px;
+        left: calc(63% - 15px);
+    }
+
+    .main-page .mobile-view.prog .progress span {
+        display: block;
+        width: 0%;
+        height: 100%;
+        background-color: #6ABD8A;
+        border-radius: 6px;
+        position: relative;
+        transition: 3s linear;
+    }
+
+    .main-page .mobile-view.prog .progress span.fill {
+        width: 63%;
+    }
+
+    .main-page .mobile-view.prog .progress span::before {
+        position: absolute;
+        content: 'You';
+        top: -50px;
+        right: -14px;
+        border: 3px solid #C8C8C8;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #485293;
+        font-size: 12px;
+        padding: 4px;
+    }
+
+    .main-page .mobile-view.prog .progress span::after {
+        position: absolute;
+        content: '';
+        width: 0;
+        height: 0;
+        top: -14px;
+        right: -7px;
+        border: 8px solid transparent;
+        border-top-color: #C8C8C8;
+    }
+
+
+    /* Done in mobile view */
+
+
+
+
+
+    .course-introduction.mobile-view {
+        border: 2px solid #C8C8C8;
+    }
+
+    .course-introduction.mobile-view {
+        border: 1px solid #e6e6e6;
+        padding: 1rem;
+        margin: 0.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .course-introduction.mobile-view>h2 {
+        text-transform: capitalize;
+        font-weight: 600;
+        font-size: 1.5rem;
+    }
+
+    .course-introduction.mobile-view .content>*:not(:last-child) {
+        padding: 0.3rem 0;
+        border-bottom: 2px solid #C8C8C8;
+    }
+
+
+    .course-introduction.mobile-view .content .line {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .course-introduction.mobile-view .line p {
+        text-transform: capitalize;
+        font-size: 1rem;
+        color: #6c6c6c;
+        font-weight: 300;
+        text-transform: capitalize;
+        line-height: 1.5;
+    }
+
+    .course-introduction.mobile-view .content .line p i {
+        margin-right: 6px;
+    }
+
+    .course-introduction.mobile-view .line span {
+        padding: 6px;
+        border-radius: 4px;
+    }
+
+    .course-introduction.mobile-view span.question {
+        background-color: #FDF2F4;
+        color: red;
+    }
+
+    .course-introduction.mobile-view .content .line span.minute {
+        background-color: #F2FAF8;
+        color: green;
+    }
+
+    /* start javascript line */
+    .content-js.mobile-view .line {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.5rem;
+        align-items: center;
+        border: 3px solid #C8C8C8;
+        margin-top: 1rem;
+    }
+
+    .content-js.mobile-view .line p {
+        font-weight: 600;
+        font-size: 1rem;
+        text-transform: capitalize;
+    }
+
+    .content-js.mobile-view .line p i {
+        font-weight: 700;
+    }
+
+    /* End javascript line */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* start video */
+    .main-page .video-section {
+        background-color: #F2FAF8;
+        padding: 0.5rem;
+    }
+
+    .main-page .video-section .video {
+        width: 100%;
+    }
+
+    .main-page .video-section .video iframe {
+        width: 100%;
+        height: 300px;
+    }
+
+
+
+
+
+
+
+
+    .main-page .video-section .comments>h2 {
+        padding-top: 1rem;
+    }
+
+    .main-page .video-section .comments .comment {
+        display: grid;
+        grid-template-columns: 100px 1fr;
+        justify-content: flex-start;
+        gap: 1rem;
+        align-items: flex-start;
+        margin-left: 1rem;
+        border-bottom: 2px solid #e6e6e6;
+    }
+
+    form textarea {
+        resize: none;
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* popup ask question */
+.ask-popup {
+    position: fixed;
+    top: 0px;
+    left: 110%;
+    width: 100%;
+    height: 100%;
+    background-color: #F2FAF8;
+    border: 2px solid #C8C8C8;
+    transition: 1s;
+    padding-top: 1rem;
+}
+
+.ask-popup.show {
+    left: 10px;
+    transition: 1s;
+    overflow: hidden;
+}
+
+.ask-popup .ask-form {
+    padding: 2rem;
+}
+
+.ask-popup .ask-form>div {
+    display: flex;
+    justify-content: center;
+    flex-flow: column wrap;
+    margin-bottom: 1rem;
+    /* border-bottom: 1px solid #C8C8C8; */
+}
+
+.ask-popup .ask-form>div label {
+    font-size: 1.2rem;
+    color: #000;
+    margin-bottom: 1rem;
+}
+
+.ask-popup .ask-form>div input {
+    border: 2px solid #C8C8C8;
+    /* background-color: #6c6c6c; */
+    padding: 5px;
+    border-radius: 8px;
+    max-width: 400px;
+}
+
+.ask-popup .ask-form>div input:focus {
+    border: none;
+    outline: none;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.ask-popup .ask-form>div textarea {
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    padding: 0.5rem;
+    max-width: 400px;
+    height: 100px;
+    max-height: 150px;
+    resize: vertical;
+}
+
+.ask-popup .ask-form>div textarea:focus {
+    outline: none;
+}
+
+.close-ask-popup {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    cursor: pointer;
+    color: red;
+    border-radius: 50px;
+}
+
+
+
+
+/* popup advice question */
+.advice-popup {
+    position: fixed;
+    top: 0px;
+    left: 110%;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    transition: 1s;
+    text-align: center;
+    padding-top: 1rem;
+}
+
+.advice-popup.show {
+    left: 0px;
+    transition: 1s;
+    overflow: hidden;
+}
+
+.advice-popup h2 {
+    font-weight: 400;
+    font-size: 1.4rem;
+    color: #080264;
+}
+
+.advice-popup h3 {
+    color: #080264;
+    font-weight: 700;
+    font-size: 1.2rem;
+
+}
+
+.advice-popup .advice-random {
+    background-color: #F5F9FA;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 8px;
+}
+
+.advice-popup .advice-random p {
+    color: #080264;
+    font-size: 1rem;
+}
+
+.advice-popup .advice-random i {
+    color: #FECB40;
+    font-size: 2rem;
+    padding: 1rem;
+}
+
+.advice-popup .empty-input {
+    background-color: #F5F9FA;
+    display: flex;
+    flex-flow: column wrap;
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 8px;
+}
+
+.advice-popup .empty-input>div {
+    background-color: white;
+    padding: 3rem 1rem;
+    margin: 1rem;
+    border-radius: 8px;
+}
+
+.close-advice-popup {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    cursor: pointer;
+    color: red;
+    border-radius: 50px;
+}
+
+/* start exam */
+.exam{
+    background-color: #3E54B6;
+    position: fixed;
+    width: 100%;
+    height:  100%;
+    top: 0;
+    left: 110%;
+    overflow: hidden;
+    transition: 1s;
+}
+
+.exam.show{
+    left: 0;
+}
+
+.show-exam{
+    cursor: pointer;
+}
+.exam .close-exam-popup{
+    color: red;
+    cursor: pointer;
+}
+
+.exam .head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    color: white;
+}
+.exam .head > i{
+    font-size: 2rem;
+}
+.exam .head .counter{
+    background-color: #FBD500;
+    padding: 0px 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    border-radius: 10px;
+}
+.exam .head .counter p{
+    padding: 0 0;
+    margin: 0 0;
+}
+
+.exam .head .counter i{
+    padding: 0.5rem;
+}
+
+.exam .middle{
+    display: flex;
+    justify-content: center;
+    margin: 1.5rem;
+}
+
+.exam .middle > p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    width: 35px;
+    height: 35px;
+    /* padding: 0.4rem; */
+    margin: 0.3rem;
+    border: 1px solid white;
+    border-radius: 50%;
+}
+
+.exam .middle > p:nth-child(2){
+    background-color: white;
+    color: #3E54B6;
+}
+
+.exam .question{
+    background-color: white;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+.exam .question > p{
+    font-size: 1.3rem;
+    line-height: 1.7;
+}
+
+.exam .question .line{
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    margin-top: 1.5rem;
+    display: flex;
+    /* justify-content: flex-start; */
+    align-items: center;
+}
+.exam .question .line i{
+    color: #3E54B6;
+    padding-inline: 1rem;
+}
+.exam .question .line p{
+    padding-block: 1rem;
+    padding-left: 1rem;
+    border-left: 1px solid #C8C8C8;
+    margin: 0 0;
+}
+
+
+/* start pdf file */
+.file-pdf {
+    position: fixed;
+    top: 0px;
+    left: 110%;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    transition: 1s;
+    text-align: center;
+    padding-top: 1rem;
+}
+
+.show-pdf{
+    cursor: pointer;
+}
+
+.file-pdf.show {
+    left: 0px;
+    transition: 1s;
+    overflow: hidden;
+}
+
+.file-pdf .close-pdf-popup {
+    color: red;
+    cursor: pointer;
+    position: absolute;
+    top: 40px;
+    right: 40px;
+}
